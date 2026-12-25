@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="t d">
+<title id="t">Geostatistics & Variograms</title><desc id="d">Project banner for GEOSTATISTIKA.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08111f"/><stop offset="1" stop-color="#12233c"/></linearGradient></defs>
+<rect width="1000" height="260" fill="url(#g)"/>
+<rect x="0" y="0" width="7" height="260" fill="#2dd4bf"/>
+<g><polyline points="600,215.0 605,209.7 610,203.8 615,196.5 620,187.9 625,178.6 630,169.9 635,162.9 640,158.2 645,155.7 650,154.5 655,153.2 660,150.9 665,146.8 670,141.2 675,135.0 680,129.5 685,125.6 690,124.0 695,124.2 700,125.2 705,125.8 710,124.9 715,122.2 720,118.0 725,113.3 730,109.5 735,107.5 740,107.5 745,109.1 750,111.2 755,112.5 760,112.1 765,109.9 770,106.2 775,102.4 780,99.6 785,98.7 790,99.7 795,102.1 800,104.6 805,106.1 810,105.8 815,103.5 820,100.1 825,96.8 830,94.7 835,94.5 840,96.2 845,99.0 850,101.7 855,103.0 860,102.4 865,100.1 870,96.8 875,93.8 880,92.2 885,92.7 890,94.9 895,97.9 900,100.5 905,101.5 910,100.6 915,98.0 920,94.8 925,92.1 930,91.1 935,92.1 940,94.6 945,97.7 950,100.1 955,100.7 960,99.4 965,96.6 970,93.4 975,91.1" fill="none" stroke="#2dd4bf" stroke-width="2.5"/><line x1="600" y1="95" x2="980" y2="95" stroke="#facc15" stroke-width="1" stroke-dasharray="6 6"/></g>
+<text x="44" y="58" fill="#2dd4bf" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3">GEOSTATISTIKA</text>
+<text x="44" y="124" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700">Geostatistics & Variograms</text>
+<text x="44" y="166" fill="#c7d8ea" font-family="Segoe UI,Arial,sans-serif" font-size="17">Variogram · Monte Carlo · gridding</text>
+<line x1="44" y1="192" x2="480" y2="192" stroke="#2dd4bf" stroke-width="2"/>
+</svg>
